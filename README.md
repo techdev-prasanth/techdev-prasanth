@@ -59,7 +59,7 @@ Become a Product-Level AI Engineer building production-ready AI applications.
 
 <p>
 
-🤖 LangChain • LangGraph • OpenAI • Azure OpenAI • RAG • Vector DB • Prompt Engineering • Semantic Kernel
+🤖 LangChain • LangGraph • OpenAI  • RAG • Vector DB • Prompt Engineering 
 
 </p>
 
@@ -120,25 +120,10 @@ Become a Product-Level AI Engineer building production-ready AI applications.
 
 ---
 
-# 🌱 Currently Learning
 
-- ✅ LangGraph
-- ✅ AI Agents
-- ✅ MCP
-- ✅ Context Engineering
-- ✅ CrewAI
-- ✅ Semantic Kernel
-- ✅ Azure OpenAI
-- ✅ AWS Bedrock
+ 
 
 ---
-
-# 💼 Open Source Goals
-
-- Contribute to LangChain
-- Build AI Templates
-- Create Production AI Projects
-- Share Learning
 
 ---
 
@@ -152,11 +137,7 @@ Become a Product-Level AI Engineer building production-ready AI applications.
 
 </a>
 
-<a href="mailto:YOUR_EMAIL@gmail.com">
 
-<img src="https://skillicons.dev/icons?i=gmail"/>
-
-</a>
 
 </p>
 
